@@ -1,0 +1,73 @@
+{
+  "categories": [
+    { "id": "all", "name": "All Categories" },
+    { "id": "electronics", "name": "Electronics" },
+    { "id": "clothes", "name": "Clothes" },
+    { "id": "books", "name": "Books" }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "price": 79.99,
+      "category": "electronics",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch",
+      "price": 199.99,
+      "category": "electronics",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 3,
+      "name": "Bluetooth Speaker",
+      "price": 49.99,
+      "category": "electronics",
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 4,
+      "name": "Classic Denim Jacket",
+      "price": 59.99,
+      "category": "clothes",
+      "image": "https://images.unsplash.com/photo-1551028711-22ccb7fa2f9f?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 5,
+      "name": "Cotton T-Shirt",
+      "price": 24.99,
+      "category": "clothes",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 6,
+      "name": "Running Sneakers",
+      "price": 89.99,
+      "category": "clothes",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 7,
+      "name": "The Great Gatsby",
+      "price": 12.99,
+      "category": "books",
+      "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 8,
+      "name": "Atomic Habits",
+      "price": 16.99,
+      "category": "books",
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 9,
+      "name": "Clean Code",
+      "price": 34.99,
+      "category": "books",
+      "image": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=400&h=300&fit=crop"
+    }
+  ]
+}
